@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T06:25:14Z",
+ "generated": "2026-12-09T16:14:00Z",
  "latest": {
   "pravo-yaroslavl|russia/yaroslavl/acts": {
    "attempt": 1,
@@ -21,11 +21,11 @@
     "repo": 1122,
     "source_in_scope": 1122
    },
-   "check_id": "ru-pravo-yaroslavl-20261208T061417Z",
+   "check_id": "ru-pravo-yaroslavl-20261209T160628Z",
    "commits": null,
    "corpus": "russia/yaroslavl/acts",
    "error": null,
-   "finished": "2026-12-08T06:14:51Z",
+   "finished": "2026-12-09T16:07:03Z",
    "flags": [],
    "gap": 0,
    "note": "publication.pravo.gov.ru, block region76: 1122 law-type documents listed (every page read); 1122 held here; 0 published since and not yet here; facts only, no law text (the PDF texts are under /File, which robots.txt disallows)",
@@ -45,7 +45,7 @@
    },
    "snapshot": "1122 law-type documents in block region76; newest published 2026-11-25",
    "source": "pravo-yaroslavl",
-   "started": "2026-12-08T06:14:17Z",
+   "started": "2026-12-09T16:06:28Z",
    "unexplained": 0,
    "update": {
     "parts": []
