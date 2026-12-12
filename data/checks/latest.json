@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T15:11:48Z",
+ "generated": "2026-12-12T15:11:31Z",
  "latest": {
   "pravo-yaroslavl|russia/yaroslavl/acts": {
-   "attempt": 8,
+   "attempt": 9,
    "audit": null,
    "census": {},
-   "check_id": "ru-pravo-yaroslavl-20261211T150613Z",
+   "check_id": "ru-pravo-yaroslavl-20261212T150554Z",
    "commits": null,
    "corpus": "russia/yaroslavl/acts",
    "error": "RuntimeError: russia-yaroslavl-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-11T15:06:15Z",
+   "finished": "2026-12-12T15:05:56Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "pravo-yaroslavl",
-   "started": "2026-12-11T15:06:13Z",
+   "started": "2026-12-12T15:05:54Z",
    "unexplained": 0,
    "verify": null
   }
